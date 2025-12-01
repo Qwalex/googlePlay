@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CICalc",
+    "slug": "compound-interest-calculator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.qwalex.cicalc",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2d63583f-abf1-48c6-b2e5-fd69f9a1ef61"
+      }
+    },
+    "owner": "qwazik"
+  }
+}
